@@ -7,5 +7,3 @@ Written a C program to represent campus buildings and find a route between two b
 -Displayed the available buildings and connections <br>
 -Enter a source and destination building <br>
 -Find and display a route if one exists
-
-fdsjalfjaljo
